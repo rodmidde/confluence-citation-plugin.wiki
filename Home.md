@@ -1,1 +1,1 @@
-Welcome to the confluence-citation-plugin wiki!
+The confluence-citation-plugin enables you to add citations to your page and sum up all citations in a nice APA style bilbiography. 
