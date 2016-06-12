@@ -12,4 +12,4 @@ Step 3: Create a Bilbiography page and add the Bibliography macro for your space
 
 ![Add bibliography](https://github.com/rodmidde/confluence-citation-plugin/raw/master/doc/wiki/images/add-bibliography.png)
 
-Like to have issues fixed or features added? File an issue or, even better, join me!
+Like to have issues fixed or features added? File an [issue](https://github.com/rodmidde/confluence-citation-plugin/issues "Issues") or, even better, join me!
